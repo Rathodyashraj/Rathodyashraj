@@ -1,5 +1,4 @@
 <h1 align="center">Hi 👋, I'm Yashraj Rathod</h1>
-<h3 align="center">Final-year CSE @ IIT Jodhpur</h3>
 
 ## 💫 About Me:
 
